@@ -42,3 +42,5 @@ Linear programming and optimization techniques are used across logistics, supply
 
 #OUTPUT
 
+<img width="700" height="400" alt="Image" src="https://github.com/user-attachments/assets/8f6be5c9-0c45-46f8-86db-b15bd6266f45" />
+
